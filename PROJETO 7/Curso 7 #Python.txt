@@ -1,0 +1,94 @@
+Curso 7 #Python
+
+Operadores aritméticos
+=============
+Operadores
++ Adição = 5 + 2 == 7
+- Subtração = 5 - 2 == 3
+* Multiplicação = 5 * 2 == 10
+/ Divisão = 5 / 2 == 2.5
+** Potencia = 5 ** 2 == 25
+// Divisão inteira = 5 // 2 == 2
+% Resto da divisão = 5 % 2 == 1
+
+Para ter o calculo, precisa ter ==
+=================
+Ordem de Precedência de calculo.
+
+1º () - Começar a calcula o que está dentro do parênteses.
+2º ** - Potência
+3º * / // %
+4º +-
+=================
+Podemos utilizar alguns operadores aritméticos com string. Exemplo;
+
+'oi' + 'olá' = 'oiolá'
+'oi' * 5 = 'oioioioioi'
+
+Percebemos que podemos colocar quantas vezes a gente quiser a palavra apenas usando os operadores aritméticos
+
+Também podemos colocar espaço como alinhamento;
+
+nome = input("Qual é seu nome? ")
+print("Prazer em te conhecer {:20}!".format(nome))
+{:20} dentro da string indica que o nome será mostrado ocupando 20 espaços, alinhado à esquerda por padrão.
+
+E assim por diante.
+
+print("1ª Prazer em te conhecer {:20}!".format(nome))
+1ª Prazer em te conhecer Gustavo             !
+1ª Mostrará o nome com 20 caracteres que será os espaços.
+
+print("2ª Prazer em te conhecer {:<20}!".format(nome))
+2ª Prazer em te conhecer Gustavo             !
+2ª Mostrará o nome com 20 caracteres que será os espaços a direita.
+
+print("3ª Prazer em te conhecer {:>20}!".format(nome))
+3ª Prazer em te conhecer              Gustavo!
+3ª Mostrará o nome com 20 caracteres que será os espaços a esquerda.
+
+print("4ª Prazer em te conhecer {:^20}!".format(nome))
+4ª Prazer em te conhecer       Gustavo       !
+4ª Mostrará alinhado no centro.
+
+print("5ª Prazer em te conhecer {:=^20}!".format(nome))
+5ª Prazer em te conhecer ======Gustavo=======!
+5ª Mostrará alinhado o nome com sinal de igual.
+
+print("6ª Prazer em te conhecer {:=>20}!".format(nome))
+6ª Prazer em te conhecer =============Gustavo!
+6ª Mostrará alinhado o nome com sinal de igual à esquerda.
+
+print("7ª Prazer em te conhecer {:=<20}!".format(nome))
+7ª Prazer em te conhecer Gustavo=============!
+7ª Mostrará alinhado o nome com sinal de igual à direita.
+=================
+Com os números podemos colocar um limite no número quando o numero for quebrado;
+{:.4f} - o quatro será até a casa que o número será mostrado, o f - float do número decimal
+{:.4f} - 3.3333
+=================
+PRINT SEM QUEBRA A LINHA
+
+Quando tivermos duas linhas de print, basta colocar no final a FUNÇÃO end="" para que as linhas não seja quebradas. Segue um exemplo abaixo;
+
+print("Segue os valores dos cálculos. A soma {}, a subtração {}, a multiplicação {}.".format(a,s,m))
+print("a divisão {:.4f}, a potencia {}, a divisão inteira {} e o resto da divisão {}.".format(d,p,di,rd));
+
+SEM O END=""
+Segue os valores dos cálculos. A soma 35, a subtração -5, a multiplicação 300.
+E a divisão 0.7500, a potencia 332525673007965087890625, a divisão inteira 0 e o resto da divisão 15.
+
+print("Segue os valores dos cálculos. A soma {}, a subtração {}, a multiplicação {}.".format(a,s,m), end="")
+print("a divisão {:.4f}, a potencia {}, a divisão inteira {} e o resto da divisão {}.".format(d,p,di,rd));
+
+COM O END=""
+Segue os valores dos calculos. A soma 17, a subtração 7, a multiplicação 60.E a divisão 2.4000, a potencia 248832, a divisão inteira 2 e o resto da divisão 2.
+
+Podemos ter varias atribuições dentro end=">>>", "@@@",";;;" etc
+
+Segue alguns exemplos
+Segue os valores dos calculos. A soma 79, a subtração 73, a multiplicação 228.**>>>**E a divisão 25.3333, a potencia 438976, a divisão inteira 25 e o resto da divisão 1.
+
+Segue os valores dos calculos. A soma 79, a subtração 73, a multiplicação 228.**@@@**E a divisão 25.3333, a potencia 438976, a divisão inteira 25 e o resto da divisão 1.
+
+Segue os valores dos calculos. A soma 79, a subtração 73, a multiplicação 228.**;;;**E a divisão 25.3333, a potencia 438976, a divisão inteira 25 e o resto da divisão 1.

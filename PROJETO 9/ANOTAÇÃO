@@ -1,0 +1,60 @@
+MANIPULANDO TEXTO
+============
+
+'Curso em Vídeo Python' = string, cadeia de caracteres
+
+Cada letra e espaço tem o seu indice. ex C-1 u-2 r-3 s-4 o-4 -5 e-6 m-7
+repara que 5 não tem letra, mas tem espaço que é uma string também.
+
+[] - colchetes entra como conceito de lista, mas da para localiza em qual posição a letra se encontra =
+frase('Curso em Vídeo Python');
+fatiamento = frase[9] - letra:V, por que 9 é V?Porque a posição do V está no 9
+
+Também conseguimos localizar um periodo para puxar da frase =
+
+1ª frase[9:13] → 'Víde'
+Pega os caracteres do índice 9 até 12 (o 13 não entra).
+Começa no “V” e vai até o “e”.
+
+2ª frase[9:21] → 'Vídeo Python'
+Vai do índice 9 até o 20, pegando tudo até o final da frase.
+Se o número final ultrapassar o limite da string, Python simplesmente vai até o fim, sem erro.
+
+3ª frase[9:21:2] → 'VdoPto'
+Pega do índice 9 ao 20, pulando de 2 em 2 caracteres.
+
+4ª frase[:5] → 'Curso'
+Começa no início (índice 0) e vai até o índice 4.
+O 5 é exclusivo (não é incluído).
+
+5ª frase[15:] → 'Python'
+Começa no índice 15 e vai até o final da string, já que não há limite final definido.
+
+6ª frase[9::3] → 'VePh'
+Começa no índice 9 e vai até o fim, pulando de 3 em 3.
+
+Em Python, o computador distingue letras maiúsculas de minúsculas.
+Isso quer dizer que “A” e “a” são caracteres diferentes
+
+len(frase) = mostrará o tanto de caracteres tem na frase
+frase.count('0') = mostrará quantos letras tem a dentro da count na frase.
+frase.count('0',0:13) = buscará a letra "o" no número inicial "0" até "13" numero final.
+frase.find("...") = frase, aonde que está será procurado se tem a palavra, find para procurar a palavra na frase. Se o resultado for 0 é pq a palavra foi encontrada, senão será -1 significa que palavra não foi encontrada
+"Curso" in frase = verificar se tem a palavra digitada dentro de aspas, se tiver a retornará TRUE caso contrário FALSE.
+
+TRANSFORMAÇÃO
+
+frase.replace('Python','Android') = replace - trocar a palavra, essa codificação substituir a palavra.
+frase.upper() = Transformará todas as letras em maiuscula na frase.
+frase.lower() = Transformará todas as letras em miniscula na frase.
+frase.capitalize() = A partir do segundo caracteres todas as letras ficarão em minisculas.
+frase.title() = Todas as primeiras letras das frases ficarão em letras maiusculas.
+frase1.strip() = Apagará os espaços que não tem necessidade.
+frase1.rstrip() = removerá os espaços do lado direito.
+frase1.lstrip() = removerá os espaços do lado direito.
+
+DIVISAO
+frase.split = onde tiver espaço, colocará uma divisão = ['Curso', 'em', 'Video', 'Python']
+
+JUNÇÃO
+'-'.join(frase) = O que tem dentro de '', colocará no meio das letras da frase. C-u-r-s-o- -e-m- -V-i-d-e-o- -P-y-t-h-o-n

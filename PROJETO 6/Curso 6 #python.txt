@@ -1,0 +1,57 @@
+Curso 6 #python
+Tipos primitivos;
+int - inteiro
+float - real
+bool - sequencia de verdadeiro ou falso: True ou False
+str - será somente para texto
+
+Para fazer qualquer tipo de calculo com número inteiro, precisar colocar um int (inteiro) antes do input;
+ 	ex:
+ 		jeito errado;
+ 		n1=input('Digite um número: ')
+ 		n2=input('Digite mais um número: ')
+ 		jeito certo;
+ 		n1=int(input('Digite um número: '))
+ 		n2=int(input('Digite mais um número: '))
+
+Os números que são inteiros(int) para python: 7, -4, 0 e 9875
+=========================================================
+Para fazer qualquer tipo de calculo com número real, precisar colocar um float (real) antes do input;
+ 	ex:
+ 		jeito errado;
+ 		n1=input('Digite um número: ')
+ 		n2=input('Digite mais um número: ')
+ 		jeito certo;
+ 		n1=float(input('Digite um número: '))
+ 		n2=float(input('Digite mais um número: '))
+
+Os números que são real(float) para python: 4.5, 0.076, -15.223 e 7.0
+=========================================================
+Para utilizar o bool somente com uma sequencia de verdadeiro ou falso, vale se atentar que somente aceitará com tipo primitivos declarado com as inicias em maiúsculo. True → significa Verdadeiro e False → significa Falso
+ 	ex:
+ 		chovendo = True
+ 		sol = False
+
+ 		print(chovendo)  # mostra True
+ 		print(sol)       # mostra False
+
+
+ 		Usamos o bool para tomar decisões no programa, como:
+
+ 		if chovendo:
+ 		print("Leve um guarda-chuva!")
+ 		se:
+ 		  print("Pode sair tranquilo.")
+=========================================================
+Para transformar algo em texto (string), você usa o str() no início.
+ex:
+ 	numero = 10
+ 	texto = str(numero)
+
+ 	print(texto)
+ 	print(type(texto))
+=========================================================
+Para descobrir o tipo da variável, basta colocar um type após de declarar o print.
+print(type(n1))
+Também existe outra forma de descobri qual é tipo da variável para de digita. utilizado o objeto is..., que tem diversos tipos para verificar o tipo.
+=========================================================

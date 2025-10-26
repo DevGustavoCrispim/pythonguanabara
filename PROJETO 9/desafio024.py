@@ -1,0 +1,5 @@
+nome_cidade = str(input("Digite o nome da cidade: ")).strip()
+print(nome_cidade)
+print(nome_cidade[:5] == "Santo")
+print(" ")
+print("Santo" in nome_cidade)

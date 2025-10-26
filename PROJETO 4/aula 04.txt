@@ -1,0 +1,7 @@
+aula 04
+
+Aprendizagem a mexer no IDLE
+variável com input
+
+1º desafio = escreve um nome de uma pessoa e colocar uma de boas-vindas
+2º 

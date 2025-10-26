@@ -1,0 +1,37 @@
+Para incluir alguma coisa em python, devemos aplicar o import
+
+import bebida = importará todas as bebidas que tem no python - (Coca-Cola, pespi, fanta e guaraná)
+import doce = importará todos os doces que tem no python - (pudim, bolo, chocolate e amendoim)
+
+caso você queira um import seletivo, nesta maneira só ira importa o que você deseja realmente; 
+from = busca
+doce = cardápio de DOCE
+import = importação 
+pudim = doce desejado
+
+ficaria da seguinte maneira 
+
+from doce import pudim
+from bebida import Coca-Cola
+=======================================================
+math = importa biblioteca de matemática 
+
+algumas módulos que tem na biblioteca math;
+
+ceil - arredonda o número para cima. ex - math.ceil(4.2) → 5
+floor - arredonda o número para baixo. ex - math.floor(4.8) → 4
+trunc - remove a parte decimal. ex - math.trunc(4.9) → 4 (sem arredondar)
+pow - calcula a potencia. ex - math.pow(2, 3) → 8
+sqrt - calcula a raiz quadrada. ex - math.sqrt(9) → 3
+factorial - calcula o fatorial de número. ex - math.factorial(5) → 120
+
+para importa um modulo seletivo;
+
+from math import ceil
+
+para importar dois módulos seletivos;
+
+from math import ceil,floor
+
+
+
